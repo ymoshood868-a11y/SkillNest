@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Router link styles */
+a:visited {
+  color: inherit;
+}
+
+/* SweetAlert2 custom styles */
+.swal-popup {
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  padding: 40px !important;
+  background: white;
+}
+
+.swal-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swal-popup .swal2-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.swal-popup .swal2-icon {
+  width: 60px !important;
+  height: 60px !important;
+  border-radius: 50% !important;
+  margin-bottom: 16px;
+}
+
+.swal-popup .swal2-confirm {
+  background-color: #f97316 !important;
+  border-radius: 6px;
+  padding: 12px 32px !important;
+  font-weight: 600;
+}
+
+.swal-popup .swal2-confirm:hover {
+  background-color: #ea580c !important;
+}
