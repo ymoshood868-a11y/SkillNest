@@ -1,13 +1,13 @@
 import { createRouter, createWebHistory } from "vue-router";
-import HomeView from "@/views/HomeView.vue";
-import SignUpView from "@/views/SignUpView.vue";
-import LoginView from "@/views/Login-view.vue";
+import Home from "@/views/Home.vue";
+import SignUpView from "@/views/SignUp.vue";
+import LoginView from "@/views/Login.vue";
 
 const routes = [
   {
     path: "/",
     name: "Home",
-    component: HomeView,
+    component: Home,
   },
   {
     path: "/signup",
@@ -42,7 +42,7 @@ const routes = [
 ];
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHistory('/SkillNest/'),
   routes,
 });
 
